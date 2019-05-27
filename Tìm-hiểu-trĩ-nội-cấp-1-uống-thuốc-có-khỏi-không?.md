@@ -1,0 +1,1 @@
+[Bệnh trĩ nội độ 1 uống thuốc có khỏi không](https://bacsionline.org/mac-benh-tri-noi-do-1-uong-thuoc-co-khoi-khong.html) là vấn đề mà rất nhiều người đang quan tâm và muốn được giải đáp thắc. Hiểu được điều đó chúng tôi đã có 1 bài viết để giải đáp thắc mắc này.
